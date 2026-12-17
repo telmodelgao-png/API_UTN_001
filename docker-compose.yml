@@ -1,0 +1,6 @@
+services:
+  api_utn_001:
+    image: ${DOCKER_REGISTRY-}apiutn001
+    build:
+      context: .
+      dockerfile: API_UTN_001/Dockerfile
