@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="API_UTN_001/API_UTN_001.csproj" />
+  <Project Path="AppUtn.Entidades/AppUtn.Entidades.csproj" Id="09e47ce8-511f-480a-b8a7-dbca72a67f03" />
+</Solution>
